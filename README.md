@@ -4,13 +4,12 @@ A **horizontal navigation bar**, or navbar for short, is a common design pattern
 
 ## Instructions
 
-1. Each person in the group should create a new repository under their GitHub account using this one as a template.
-2. Clone the repository down to your local machine.
-3. Open the cloned folder with VS Code.
-4. Live serve `index.html` to see the starting point for this guided practice.
-5. Choose one person in your group to share their screen initially. This role will swap after each section.
-6. As a team, read each question out loud and reach a consensus on the answer before moving to the next question.
-7. Every person in the team should follow along and type the answers on their own computers.
+1. Each person in the group should clone this repository down to your local machine. This will not be submitted.
+2. Open the cloned folder with VS Code.
+3. Live serve `index.html` to see the starting point for this guided practice.
+4. Choose one person in your group to share their screen initially. This role will swap after each section.
+5. As a team, read each question out loud and reach a consensus on the answer before moving to the next question.
+6. Every person in the team should follow along and type the answers on their own computers.
 
 > [!NOTE]
 >
