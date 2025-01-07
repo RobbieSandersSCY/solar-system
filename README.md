@@ -7,7 +7,7 @@ A **horizontal navigation bar**, or navbar for short, is a common design pattern
 1. Each person in the group should clone this repository down to your local machine. This will not be submitted.
 2. Open the cloned folder with VS Code.
 3. Live serve `index.html` to see the starting point for this guided practice.
-4. Choose one person in your group to share their screen initially. This role will swap after each section.
+4. Choose one person in your group to be the **Driver** initially. Everyone else will be a **Navigator**. These roles will swap after each section.
 5. As a team, read each question out loud and reach a consensus on the answer before moving to the next question.
 6. Every person in the team should follow along and type the answers on their own computers.
 
@@ -37,7 +37,7 @@ Flex items can be repositioned along an axis. **Justify** will move items along 
 
 ![Solar system website with a justified navbar](images/navbar.png)
 
-Before continuing to the next section, select another person to share their screen.
+Before continuing to the next section, select another person to be the Driver.
 
 ## Change the sizing of flex items
 
@@ -61,7 +61,7 @@ Currently, the total **grow factor** is $1+1+2=4$. This determines the _ratio_ o
 
 ![The free space within the navbar is now distributed to the flex items.](images/flex_sizing.png)
 
-Before continuing to the next section, select another person to share their screen.
+Before continuing to the next section, select another person to be the Driver.
 
 ## Nest flexbox containers
 
@@ -78,7 +78,7 @@ At this point, our `nav` is a flexbox that rearranges the `section`s, each of wh
 
 ![The planet links are now separated into two sections. The inner section is half as big as the outer section.](images/nested_flex.png)
 
-Before continuing to the next section, select another person to share their screen.
+Before continuing to the next section, select another person to be the Driver.
 
 ## Center an element
 
