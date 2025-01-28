@@ -31,9 +31,9 @@ Flex items can be repositioned along an axis. **Justify** will move items along 
 >
 > In flexbox layouts, the property `justify-items` is ignored. See [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_box_alignment/Box_alignment_in_flexbox) for more information.
 
-1. According to the definitions above, what would the property `justify-content` change?
-2. What would the property `align-items` change?
-3. Style `nav` so that its children are evenly distributed along the main axis. Mercury should be flush with the left edge, and Neptune should be flush with the right edge. The children should also be centered along the cross axis.
+6. According to the definitions above, what would the property `justify-content` change?
+7. What would the property `align-items` change?
+8. Style `nav` so that its children are evenly distributed along the main axis. Mercury should be flush with the left edge, and Neptune should be flush with the right edge. The children should also be centered along the cross axis.
 
 ![Solar system website with a justified navbar](images/navbar.png)
 
@@ -43,17 +43,17 @@ Before continuing to the next section, select another person to be the Driver.
 
 One major benefit to using flexbox is that the size of a flex item is _flexible_ along the main axis. A flexbox container will keep track of the **free space** and distribute it according to the needs of its flex items. This means that a flex item can **grow** or **shrink** depending on the space available.
 
-1. Set the `flex-grow` property of `#earth` to `1`. What happens?
-2. Set the `flex-grow` property of `#mars` to `1`. What happens?
-3. Set the `flex-grow` property of `#jupiter` to `2`. What happens?
+9. Set the `flex-grow` property of `#earth` to `1`. What happens?
+10. Set the `flex-grow` property of `#mars` to `1`. What happens?
+11. Set the `flex-grow` property of `#jupiter` to `2`. What happens?
 
 Currently, the total **grow factor** is $1+1+2=4$. This determines the _ratio_ of how the free space is distributed.
 
-1. What fraction of the free space do Earth and Mars get?
-2. What fraction of the free space does Jupiter get?
-3. Set the `flex-grow` property of `#saturn` to `3`. What fraction of the free space do Earth, Mars, and Jupiter now get?
-4. To adjust the size of flex items, is the `flex-grow` property changed for the flexbox container or the flex items?
-5. How does `gap` affect a flexbox's free space?
+12. What fraction of the free space do Earth and Mars get?
+13. What fraction of the free space does Jupiter get?
+14. Set the `flex-grow` property of `#saturn` to `3`. What fraction of the free space do Earth, Mars, and Jupiter now get?
+15. To adjust the size of flex items, is the `flex-grow` property changed for the flexbox container or the flex items?
+16. How does `gap` affect a flexbox's free space?
 
 > [!NOTE]
 >
@@ -67,12 +67,12 @@ Before continuing to the next section, select another person to be the Driver.
 
 A flexbox container can only rearrange its _direct_ children. Flexbox containers can be _nested_ in order to rearrange further descendants.
 
-1. In the HTML, wrap the links for the first four planets in a `section` with two classes: `inner` and `planets`. Wrap the links for the last four planets in a `section` with two classes: `outer` and `planets`. What happens?
-2. Why do the previously-set grow factors no longer apply?
-3. Set the grow factors of the two sections so that the `outer` section is twice as big as the `inner` section.
-4. Write a rule to flex all elements with the class `planets`. This will cause the grow factors to be applied again. Why are the planet size ratios different from before?
-5. What fraction of the inner planets' free space do Earth and Mars now take?
-6. What fraction of the outer planets' free space do Jupiter and Saturn now take?
+17. In the HTML, wrap the links for the first four planets in a `section` with two classes: `inner` and `planets`. Wrap the links for the last four planets in a `section` with two classes: `outer` and `planets`. What happens?
+18. Why do the previously-set grow factors no longer apply?
+19. Set the grow factors of the two sections so that the `outer` section is twice as big as the `inner` section.
+20. Write a rule to flex all elements with the class `planets`. This will cause the grow factors to be applied because each planet link is once again a direct child of a flex container. Why are the planet size ratios different from before?
+21. What fraction of the inner planets' free space do Earth and Mars now take?
+22. What fraction of the outer planets' free space do Jupiter and Saturn now take?
 
 At this point, our `nav` is a flexbox that rearranges the `section`s, each of which is _also_ a flexbox that rearranges the individual links for each planet.
 
@@ -84,11 +84,11 @@ Before continuing to the next section, select another person to be the Driver.
 
 Another common use case of flexbox is to center an element within its parent. This used to be much more difficult before flexbox, but now it's relatively straightforward!
 
-1. Look at the provided HTML file. What are the direct children of `body`?
-2. Flex the `body` as a `column` and set the grow factor of `main` to `1`. What do you think this will change? Make this prediction _before_ writing the CSS.
-3. Did anything change? How much free space is available in `body`?
-4. Set the `height` of `body` to `100vh`. What happens now?
-5. What is the relationship between a flexbox container's size, main axis, and free space?
-6. Put it all together! Style `main` so that the planet emoji is centered within its borders.
+23. Look at the provided HTML file. What are the direct children of `body`?
+24. Flex the `body` as a `column` and set the grow factor of `main` to `1`. What do you think this will change? Make this prediction _before_ writing the CSS.
+25. Did anything change? How much free space is available in `body`?
+26. Set the `height` of `body` to `100vh`. What happens now?
+27. What is the relationship between a flexbox container's size, main axis, and free space?
+28. Put it all together! Style `main` so that the planet emoji is centered within its borders.
 
 ![The final website with the planet emoji centered within the borders of main.](images/centered_planet.png)
