@@ -44,3 +44,51 @@ footer {
 }
 
 /* === Write your styles below. === */
+
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1ch;
+}
+
+#earth {
+  flex-grow: 1;
+}
+
+#mars {
+  flex-grow: 1;
+}
+
+#jupiter {
+  flex-grow: 2;
+}
+
+#saturn {
+  flex-grow: 3;
+}
+
+.outer {
+  flex-grow: 2;
+}
+
+.inner {
+  flex-grow: 1;
+}
+
+.planets {
+  display: flex;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+main {
+  flex-grow: 1;
+}
